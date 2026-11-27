@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --nex-forest-green: #0B2E1E;
+    --nex-primary-green: #166534;
+    --nex-vibrant-green: #22C55E;
+    --nex-lime-green: #84CC16;
+    --nex-soft-green: #F1FDF4;
+    --nex-graphite: #111827;
+    --nex-canvas: #F8FAF9;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #F8FAF9;
+    color: #111827;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Montserrat', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}

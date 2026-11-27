@@ -1,0 +1,6 @@
+{
+  "name": "NexColetas 2.0",
+  "description": "Plataforma SaaS regional de logística, coletas e entregas para Manhuaçu e região — Sua coleta. Nossa conexão.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
